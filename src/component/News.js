@@ -111,6 +111,7 @@ export default class News extends Component {
       <div >
         <div className='container text-center' style={{marginTop: '70px'}}>
           <h1> Today's Top Headlines</h1>
+          <h3> {this.props.category.charAt(0).toUpperCase() + this.props.category.slice(1)} </h3>
         </div>
 
         <InfiniteScroll
